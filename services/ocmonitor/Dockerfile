@@ -15,11 +15,11 @@ COPY --from=base --chown=root:root --chmod=0755 /gosu /bin/gosu
 COPY --from=base --chown=root:root --chmod=0755 /tini /bin/tini
 
 ARG ocmonitor_repo="https://github.com/Shlomob/ocmonitor-share"
-ARG ocmonitor_commit="refs/tags/1.0.5"
+ARG ocmonitor_ref="main"
 
 RUN set -ex \
  && pip install --no-cache-dir \
-      "opencode-monitor @ ${ocmonitor_repo}/archive/${ocmonitor_commit}.tar.gz" \
+      "opencode-monitor @ ${ocmonitor_repo}/archive/${ocmonitor_ref}.tar.gz" \
  && find /usr/local -depth -type d -name '__pycache__' -exec rm -rf '{}' \; \
  && rm -rf ~/.cache
 
