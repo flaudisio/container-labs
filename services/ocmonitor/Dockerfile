@@ -9,7 +9,7 @@ RUN set -ex \
  && wget -q -O /gosu "https://github.com/tianon/gosu/releases/download/${gosu_version}/gosu-${DL_ARCH}" \
  && wget -q -O /tini "https://github.com/krallin/tini/releases/download/v${tini_version}/tini-static-${DL_ARCH}"
 
-FROM python:3.13-slim
+FROM python:3.14-slim
 
 COPY --from=base --chown=root:root --chmod=0755 /gosu /bin/gosu
 COPY --from=base --chown=root:root --chmod=0755 /tini /bin/tini
