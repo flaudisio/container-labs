@@ -49,7 +49,7 @@ job "pgreplication" {
       driver = "docker"
 
       config {
-        image      = "postgres:14-alpine"
+        image      = "postgres:14.25-alpine"
         force_pull = true
         ports      = ["postgres"]
 
@@ -137,7 +137,7 @@ job "pgreplication" {
       driver = "docker"
 
       config {
-        image      = "postgres:14-alpine"
+        image      = "postgres:14.25-alpine"
         force_pull = true
         ports      = ["postgres"]
 

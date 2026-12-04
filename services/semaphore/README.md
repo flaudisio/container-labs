@@ -10,7 +10,7 @@ in-network alias, `semaphore.local:3000`, which the runner, exporter and MCP ser
 
 | Service | Image | Role |
 | --------- | ----- | ---- |
-| `postgres-server` | `postgres:18-alpine` | Semaphore database (PostgreSQL 18) |
+| `postgres-server` | `postgres:18.7-alpine` | Semaphore database (PostgreSQL 18) |
 | `semaphore` | `flaudisio/semaphore-server:2.20.23` | Web UI, API and scheduler |
 | `runner-01` | `flaudisio/semaphore-runner:2.20.23-ansible-2.21` | Task runner with Ansible 2.21 |
 | `postgres-backups` | `prodrigestivill/postgres-backup-local:18-alpine` | Scheduled DB dumps |
