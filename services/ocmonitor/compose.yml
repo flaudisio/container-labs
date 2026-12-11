@@ -5,7 +5,7 @@ services:
     build:
       context: .
       args:
-        ocmonitor_ref: refs/tags/1.0.5
+        ocmonitor_ref: refs/tags/1.0.6
     command: ocmonitor --config /app/config.toml metrics
     restart: unless-stopped
     ports:
