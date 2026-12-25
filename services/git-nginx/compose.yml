@@ -1,7 +1,7 @@
 ---
 services:
   nginx:
-    # image: nginx:stable-alpine
+    # image: nginx:1-alpine
     image: flaudisio/git-nginx-poc:latest
     build:
       context: .
