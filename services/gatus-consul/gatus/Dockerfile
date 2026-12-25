@@ -1,8 +1,8 @@
-FROM hashicorp/consul:1.20 AS consul-base
-FROM hashicorp/consul-template:0.39 AS consul-template-base
-FROM twinproduction/gatus:v5.15.0 AS gatus-base
+FROM hashicorp/consul:2.1.1 AS consul-base
+FROM hashicorp/consul-template:0.43.1 AS consul-template-base
+FROM twinproduction/gatus:v5.38.0 AS gatus-base
 
-FROM alpine:3.21
+FROM alpine:3.25.1
 
 COPY --from=consul-base /bin/consul /bin/consul
 COPY --from=consul-template-base /bin/consul-template /bin/consul-template

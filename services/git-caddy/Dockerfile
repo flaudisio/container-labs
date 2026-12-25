@@ -1,4 +1,4 @@
-FROM caddy:2.9.1-alpine
+FROM caddy:2.11.9-alpine
 
 ARG S6_OVERLAY_VERSION=3.2.0.2
 

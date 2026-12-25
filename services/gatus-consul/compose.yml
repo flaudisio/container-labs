@@ -3,7 +3,7 @@ name: gatus
 
 services:
   consul-server:
-    image: hashicorp/consul:1.20@sha256:200471c74bc0965cd20c81eacc31a209873d5d9e599fe637ceb856b0cbbc518d
+    image: hashicorp/consul:2.1.1@sha256:a88c5e1c766c8060c70310127b045ab9073b97e7bbeb81da63906c8e23738e04
     command: agent -config-dir=/consul/config
     hostname: consul-server
     restart: unless-stopped
