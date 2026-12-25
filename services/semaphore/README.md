@@ -14,7 +14,7 @@ in-network alias, `semaphore.local:3000`, which the runner, exporter and MCP ser
 | `semaphore` | `flaudisio/semaphore-server:2.20.25` | Web UI, API and scheduler |
 | `runner-01` | `flaudisio/semaphore-runner:2.20.25-ansible-2.21` | Task runner with Ansible 2.21 |
 | `postgres-backups` | `prodrigestivill/postgres-backup-local:18-alpine` | Scheduled DB dumps |
-| `exporter` | `vremenar/semaphore-prometheus-exporter:1.4.0` | Prometheus metrics |
+| `exporter` | `vremenar/semaphore-prometheus-exporter:1.4.1` | Prometheus metrics |
 | `mcp` | `ghcr.io/cloin/semaphore-mcp:1.0.6` | MCP server over HTTP |
 
 Every image is pinned by digest; bump the tag and digest together.
