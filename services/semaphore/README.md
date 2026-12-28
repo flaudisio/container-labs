@@ -65,8 +65,6 @@ mise run setup    # from services/semaphore/, needs sudo
   pinned to this stack instead of reaching the server over the host network.
 - Ansible versioning lives in the runner image, which keeps `ansible-*` tooling independent of
   the server image.
-- Forwards `ANSIBLE_GALAXY_SERVER_*` to jobs; the Galaxy proxy is external to this stack
-  (`galaxy-proxy.home.flaudisio.cloud`), not a compose service.
 
 ### Exporter and MCP server
 

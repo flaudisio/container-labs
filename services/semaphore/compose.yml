@@ -68,15 +68,6 @@ services:
       SEMAPHORE_WEB_ROOT: http://semaphore.local:3000
       SEMAPHORE_TMP_PATH: /tmp/semaphore
       SEMAPHORE_RUNNER_TOKEN: ${SEMAPHORE_RUNNER_TOKEN}
-      SEMAPHORE_FORWARDED_ENV_VARS: >-
-        [
-          "ANSIBLE_GALAXY_SERVER_LIST",
-          "ANSIBLE_GALAXY_SERVER_LOCAL_URL",
-          "ANSIBLE_GALAXY_SERVER_UPSTREAM_URL"
-        ]
-      ANSIBLE_GALAXY_SERVER_LIST: local,upstream
-      ANSIBLE_GALAXY_SERVER_LOCAL_URL: https://galaxy-proxy.home.flaudisio.cloud
-      ANSIBLE_GALAXY_SERVER_UPSTREAM_URL: https://galaxy.ansible.com
     depends_on:
       - semaphore
 
