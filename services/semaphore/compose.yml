@@ -16,7 +16,7 @@ services:
       retries: 5
 
   semaphore:
-    image: flaudisio/semaphore-server:2.20.25@sha256:614ebc5d1e40a9ed9040bcb6553b43d9ef9819d20ab5afda5e95a2b969fc1406
+    image: flaudisio/semaphore-server:2.20.25@sha256:c5d935551642e2ea4b4166cecc525114396b125c0c10da085521c2ac5b9c6668
     restart: unless-stopped
     ports:
       - 17300:3000
@@ -58,7 +58,7 @@ services:
           - semaphore.local
 
   runner-01:
-    image: flaudisio/semaphore-runner:2.20.25-ansible-2.21@sha256:4f9fa7c59623b9c1ccf6ed6c87aa14891b4ae43c779781321a31de9f34d67dc8
+    image: flaudisio/semaphore-runner:2.20.25-ansible-2.21@sha256:9bfdc2e311cdb272e45f87f373cb15f2c993e7fb9efc7dc5c66f1572d8895e83
     restart: unless-stopped
     volumes:
       - /srv/container-labs/semaphore/runner-01-config:/etc/semaphore
